@@ -1,0 +1,19 @@
+{
+  "url": "https://github.com/alex3236/daycount-NBT",
+  "name": "daycount-NBT",
+  "full_name": "alex3236/daycount-NBT",
+  "html_url": "https://github.com/alex3236/daycount-NBT",
+  "description": "MCDR 插件，获取服务器总运行时间。",
+  "archived": false,
+  "stargazers_count": 14,
+  "watchers_count": 14,
+  "forks_count": 0,
+  "readme": null,
+  "readme_url": null,
+  "license": {
+    "key": "gpl-3.0",
+    "name": "GNU General Public License v3.0",
+    "spdx_id": "GPL-3.0",
+    "url": "https://api.github.com/licenses/gpl-3.0"
+  }
+}

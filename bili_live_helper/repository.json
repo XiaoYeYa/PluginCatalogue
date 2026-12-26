@@ -1,0 +1,19 @@
+{
+  "url": "https://github.com/Aimerny/MCDRPlugins",
+  "name": "MCDRPlugins",
+  "full_name": "Aimerny/MCDRPlugins",
+  "html_url": "https://github.com/Aimerny/MCDRPlugins",
+  "description": "Aimerny's MCDR plugins repository",
+  "archived": false,
+  "stargazers_count": 9,
+  "watchers_count": 9,
+  "forks_count": 2,
+  "readme": "# Aims MCDR Plugins\n\n[![Issues](https://img.shields.io/github/issues/Aimerny/MCDRPlugins?style=flat-square)](https://github.com/Aimerny/MCDRPlugins/issues)\n[![Pull Requests](https://img.shields.io/github/issues-pr/Aimerny/MCDRPlugins?style=flat-square)](https://github.com/Aimerny/MCDRPlugins/pulls)\n[![Release](https://img.shields.io/github/v/release/Aimerny/MCDRPlugins?include_prereleases&style=flat-square)](https://github.com/Aimerny/MCDRPlugins/releases)\n[![Github Release Downloads](https://img.shields.io/github/downloads/Aimerny/MCDRPlugins/total?label=Github%20Release%20Downloads&style=flat-square)](https://github.com/Aimerny/MCDRPlugins/releases)\n\nAimerny 的 [MCDReforged](https://github.com/MCDReforged/MCDReforged) 个人插件库\n\n## 📚 插件目录\n\n1. [Bili Live Helper](https://github.com/Aimerny/MCDRPlugins/tree/main/src/bili_live_helper): B站直播弹幕姬插件\n2. [Kook In](https://github.com/Aimerny/MCDRPlugins/tree/main/src/kookin): Kook与MC消息互通,通过Kook管理服务器插件\n3. [Mirror Archive Manager](https://github.com/Aimerny/MCDRPlugins/tree/main/src/mirror_archive_manager): 借助Prime Backup的备份能力实现的存档同步插件\n4. [Offline Whitelist Reforged](https://github.com/Aimerny/MCDRPlugins/tree/main/src/offline_whitelist_reforged): 简单小巧的离线服白名单插件\n5. [Player Last Play](https://github.com/Aimerny/MCDRPlugins/tree/main/src/player_last_play): 记录玩家登录时间,统计服务器活跃度\n6. [Whitelist API](https://github.com/Aimerny/MCDRPlugins/tree/main/src/whitelist_api): 通用的白名单操作API\n\n### 📃 *已归档*\n\n1. [Kook Api](https://github.com/Aimerny/MCDRPlugins/tree/main/src/kook_api): 打通Kook与MC通信的插件\n\n## 🔇 免责声明\n\n1. 本仓库的MCDR插件开发出发点为本人自己使用, 不保证插件的功能一定符合大众预期. 如果你有好点子,欢迎 issue 👏🏻\n2. 本仓库遵循GPL3.0开源协议\n\n",
+  "readme_url": "https://raw.githubusercontent.com/Aimerny/MCDRPlugins/main/README.md",
+  "license": {
+    "key": "gpl-3.0",
+    "name": "GNU General Public License v3.0",
+    "spdx_id": "GPL-3.0",
+    "url": "https://api.github.com/licenses/gpl-3.0"
+  }
+}

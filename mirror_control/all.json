@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "schema_version": 4,
+    "id": "mirror_control",
+    "name": "Mirror Control",
+    "version": "1.0.4",
+    "link": "https://github.com/charassss/Mirror-Control",
+    "authors": [
+      "Chara_SS"
+    ],
+    "dependencies": {
+      "mcdreforged": ">=2.13.0"
+    },
+    "requirements": [
+      "mcdreforged>=2.13.0"
+    ],
+    "description": {
+      "en_us": "A plugin to control mirror server",
+      "zh_cn": "一个控制镜像服务器的插件"
+    }
+  },
+  "plugin": {
+    "schema_version": 1,
+    "id": "mirror_control",
+    "authors": [
+      "Chara_SS"
+    ],
+    "repository": "https://github.com/charassss/Mirror-Control",
+    "branch": "master",
+    "related_path": ".",
+    "labels": [
+      "management"
+    ],
+    "introduction": {
+      "en_us": "*Data fetching failed*",
+      "zh_cn": "*数据拉取失败*"
+    },
+    "introduction_urls": {
+      "en_us": "https://raw.githubusercontent.com/charassss/Mirror-Control/master/readme.md",
+      "zh_cn": "https://raw.githubusercontent.com/charassss/Mirror-Control/master/readme_zh-cn.md"
+    }
+  },
+  "release": null,
+  "repository": null
+}

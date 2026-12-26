@@ -1,0 +1,19 @@
+{
+  "url": "https://github.com/TISUnion/ChatBridge",
+  "name": "ChatBridge",
+  "full_name": "TISUnion/ChatBridge",
+  "html_url": "https://github.com/TISUnion/ChatBridge",
+  "description": "boardcast chat between mc servers or even discord server",
+  "archived": false,
+  "stargazers_count": 65,
+  "watchers_count": 65,
+  "forks_count": 35,
+  "readme": null,
+  "readme_url": null,
+  "license": {
+    "key": "lgpl-3.0",
+    "name": "GNU Lesser General Public License v3.0",
+    "spdx_id": "LGPL-3.0",
+    "url": "https://api.github.com/licenses/lgpl-3.0"
+  }
+}

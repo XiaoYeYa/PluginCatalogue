@@ -1,0 +1,28 @@
+{
+  "meta": null,
+  "plugin": {
+    "schema_version": 1,
+    "id": "qq_bot",
+    "authors": [
+      "Lonely-Sails",
+      "meng877"
+    ],
+    "repository": "https://github.com/Minecraft-QQBot/Plugin.McdReforged",
+    "branch": "main",
+    "related_path": ".",
+    "labels": [
+      "information",
+      "management"
+    ],
+    "introduction": {
+      "en_us": "*Data fetching failed*",
+      "zh_cn": "*数据拉取失败*"
+    },
+    "introduction_urls": {
+      "en_us": "https://raw.githubusercontent.com/Minecraft-QQBot/Plugin.McdReforged/main/README.md",
+      "zh_cn": "https://raw.githubusercontent.com/Minecraft-QQBot/Plugin.McdReforged/main/README.md"
+    }
+  },
+  "release": null,
+  "repository": null
+}

@@ -1,0 +1,19 @@
+{
+  "url": "https://github.com/JAs0n319/allow_suicide",
+  "name": "allow_suicide",
+  "full_name": "JAs0n319/allow_suicide",
+  "html_url": "https://github.com/JAs0n319/allow_suicide",
+  "description": "Allow player suicide without op",
+  "archived": false,
+  "stargazers_count": 0,
+  "watchers_count": 0,
+  "forks_count": 0,
+  "readme": null,
+  "readme_url": null,
+  "license": {
+    "key": "mit",
+    "name": "MIT License",
+    "spdx_id": "MIT",
+    "url": "https://api.github.com/licenses/mit"
+  }
+}

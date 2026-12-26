@@ -1,0 +1,41 @@
+{
+  "meta": {
+    "schema_version": 4,
+    "id": "simple_calculator",
+    "name": "Simple in-game calculator",
+    "version": "1.2.0",
+    "link": "https://github.com/TISUnion/Calculator",
+    "authors": [
+      "Fallen_Breath"
+    ],
+    "dependencies": {
+      "mcdreforged": ">=2.1.0-beta"
+    },
+    "requirements": [],
+    "description": {
+      "en_us": "A Simple in-game calculator",
+      "zh_cn": "一个简单的游戏内计算器"
+    }
+  },
+  "plugin": {
+    "schema_version": 1,
+    "id": "simple_calculator",
+    "authors": [
+      "Fallen_Breath"
+    ],
+    "repository": "https://github.com/TISUnion/Calculator",
+    "branch": "master",
+    "related_path": ".",
+    "labels": [
+      "tool"
+    ],
+    "introduction": {
+      "en_us": "*Data fetching failed*"
+    },
+    "introduction_urls": {
+      "en_us": "https://raw.githubusercontent.com/TISUnion/Calculator/master/readme.md"
+    }
+  },
+  "release": null,
+  "repository": null
+}

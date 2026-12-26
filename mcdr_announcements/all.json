@@ -1,0 +1,26 @@
+{
+  "meta": null,
+  "plugin": {
+    "schema_version": 1,
+    "id": "mcdr_announcements",
+    "authors": [
+      "dodo939"
+    ],
+    "repository": "https://github.com/yfy-dodo939/mcdr_announcements",
+    "branch": "main",
+    "related_path": "latest",
+    "labels": [
+      "information"
+    ],
+    "introduction": {
+      "en_us": "*Data fetching failed*",
+      "zh_cn": "*数据拉取失败*"
+    },
+    "introduction_urls": {
+      "en_us": "https://raw.githubusercontent.com/yfy-dodo939/mcdr_announcements/main/latest/introduction.md",
+      "zh_cn": "https://raw.githubusercontent.com/yfy-dodo939/mcdr_announcements/main/latest/introduction-zh_cn.md"
+    }
+  },
+  "release": null,
+  "repository": null
+}

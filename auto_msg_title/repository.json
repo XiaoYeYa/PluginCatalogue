@@ -1,0 +1,19 @@
+{
+  "url": "https://github.com/zhongbai2333/AutoMsgTitle",
+  "name": "AutoMsgTitle",
+  "full_name": "zhongbai2333/AutoMsgTitle",
+  "html_url": "https://github.com/zhongbai2333/AutoMsgTitle",
+  "description": "MCDR Plugin about Auto Print Title.",
+  "archived": false,
+  "stargazers_count": 3,
+  "watchers_count": 3,
+  "forks_count": 1,
+  "readme": null,
+  "readme_url": null,
+  "license": {
+    "key": "gpl-3.0",
+    "name": "GNU General Public License v3.0",
+    "spdx_id": "GPL-3.0",
+    "url": "https://api.github.com/licenses/gpl-3.0"
+  }
+}

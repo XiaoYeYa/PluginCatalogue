@@ -1,0 +1,19 @@
+{
+  "url": "https://github.com/RayanceKing/MCDR-BotKikai",
+  "name": "MCDR-BotKikai",
+  "full_name": "RayanceKing/MCDR-BotKikai",
+  "html_url": "https://github.com/RayanceKing/MCDR-BotKikai",
+  "description": "适用于MCDR的将假人位置朝向等信息存储至列表并提供指令映射，便捷放置，操作界面等功能的插件",
+  "archived": false,
+  "stargazers_count": 0,
+  "watchers_count": 0,
+  "forks_count": 0,
+  "readme": null,
+  "readme_url": null,
+  "license": {
+    "key": "gpl-3.0",
+    "name": "GNU General Public License v3.0",
+    "spdx_id": "GPL-3.0",
+    "url": "https://api.github.com/licenses/gpl-3.0"
+  }
+}

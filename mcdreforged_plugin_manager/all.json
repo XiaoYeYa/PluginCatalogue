@@ -1,0 +1,24 @@
+{
+  "meta": null,
+  "plugin": {
+    "schema_version": 1,
+    "id": "mcdreforged_plugin_manager",
+    "authors": [
+      "Ivan1F"
+    ],
+    "repository": "https://github.com/Ivan-1F/MCDReforgedPluginManager",
+    "branch": "master",
+    "related_path": ".",
+    "labels": [
+      "management"
+    ],
+    "introduction": {
+      "en_us": "*Data fetching failed*"
+    },
+    "introduction_urls": {
+      "en_us": "https://raw.githubusercontent.com/Ivan-1F/MCDReforgedPluginManager/master/README.md"
+    }
+  },
+  "release": null,
+  "repository": null
+}

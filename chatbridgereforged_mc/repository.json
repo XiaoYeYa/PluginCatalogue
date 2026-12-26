@@ -1,0 +1,19 @@
+{
+  "url": "https://github.com/R1ckyH/ChatBridgeReforged",
+  "name": "ChatBridgeReforged",
+  "full_name": "R1ckyH/ChatBridgeReforged",
+  "html_url": "https://github.com/R1ckyH/ChatBridgeReforged",
+  "description": "Reforged of ChatBridge, interaction with other clients(such as Minecraft server, discord bot, or other things).",
+  "archived": false,
+  "stargazers_count": 34,
+  "watchers_count": 34,
+  "forks_count": 4,
+  "readme": null,
+  "readme_url": null,
+  "license": {
+    "key": "lgpl-3.0",
+    "name": "GNU Lesser General Public License v3.0",
+    "spdx_id": "LGPL-3.0",
+    "url": "https://api.github.com/licenses/lgpl-3.0"
+  }
+}

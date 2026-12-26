@@ -1,0 +1,61 @@
+{
+  "meta": {
+    "schema_version": 4,
+    "id": "chatbridge",
+    "name": "ChatBridge v2 for MCDR",
+    "version": "2.6.3",
+    "link": "https://github.com/TISUnion/ChatBridge",
+    "authors": [
+      "Fallen_Breath"
+    ],
+    "dependencies": {
+      "mcdreforged": ">=2.2.0-"
+    },
+    "requirements": [],
+    "description": {
+      "en_us": "Broadcast chats between Minecraft servers and more",
+      "zh_cn": "跨服聊天"
+    }
+  },
+  "plugin": {
+    "schema_version": 1,
+    "id": "chatbridge",
+    "authors": [
+      "Fallen_Breath"
+    ],
+    "repository": "https://github.com/TISUnion/ChatBridge",
+    "branch": "master",
+    "related_path": ".",
+    "labels": [
+      "tool"
+    ],
+    "introduction": {
+      "en_us": "Chatbridge v2\n",
+      "zh_cn": "跨服聊天 v2\n"
+    },
+    "introduction_urls": {
+      "en_us": "https://raw.githubusercontent.com/MCDReforged/PluginCatalogue/master/plugins/chatbridge/introduction.md",
+      "zh_cn": "https://raw.githubusercontent.com/MCDReforged/PluginCatalogue/master/plugins/chatbridge/introduction-zh_cn.md"
+    }
+  },
+  "release": null,
+  "repository": {
+    "url": "https://github.com/TISUnion/ChatBridge",
+    "name": "ChatBridge",
+    "full_name": "TISUnion/ChatBridge",
+    "html_url": "https://github.com/TISUnion/ChatBridge",
+    "description": "boardcast chat between mc servers or even discord server",
+    "archived": false,
+    "stargazers_count": 65,
+    "watchers_count": 65,
+    "forks_count": 35,
+    "readme": null,
+    "readme_url": null,
+    "license": {
+      "key": "lgpl-3.0",
+      "name": "GNU Lesser General Public License v3.0",
+      "spdx_id": "LGPL-3.0",
+      "url": "https://api.github.com/licenses/lgpl-3.0"
+    }
+  }
+}

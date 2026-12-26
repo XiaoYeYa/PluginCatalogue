@@ -1,0 +1,19 @@
+{
+  "url": "https://github.com/CmmmmmmLau/CleanroomHandler",
+  "name": "CleanroomHandler",
+  "full_name": "CmmmmmmLau/CleanroomHandler",
+  "html_url": "https://github.com/CmmmmmmLau/CleanroomHandler",
+  "description": null,
+  "archived": false,
+  "stargazers_count": 0,
+  "watchers_count": 0,
+  "forks_count": 0,
+  "readme": null,
+  "readme_url": null,
+  "license": {
+    "key": "gpl-3.0",
+    "name": "GNU General Public License v3.0",
+    "spdx_id": "GPL-3.0",
+    "url": "https://api.github.com/licenses/gpl-3.0"
+  }
+}

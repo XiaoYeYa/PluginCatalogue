@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "bedrock_liteloader_handler",
+  "authors": [
+    "Elec glacier",
+    "jiangyan"
+  ],
+  "repository": "https://github.com/Elec-Glacier/liteloader_handler",
+  "branch": "main",
+  "related_path": ".",
+  "labels": [
+    "handler"
+  ],
+  "introduction": {
+    "en_us": "*Data fetching failed*",
+    "zh_cn": "*数据拉取失败*"
+  },
+  "introduction_urls": {
+    "en_us": "https://raw.githubusercontent.com/Elec-Glacier/liteloader_handler/main/README.md",
+    "zh_cn": "https://raw.githubusercontent.com/Elec-Glacier/liteloader_handler/main/README_cn.md"
+  }
+}

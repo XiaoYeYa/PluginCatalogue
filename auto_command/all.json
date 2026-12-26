@@ -1,0 +1,44 @@
+{
+  "meta": null,
+  "plugin": {
+    "schema_version": 1,
+    "id": "auto_command",
+    "authors": [
+      "bzyyyyyyyy"
+    ],
+    "repository": "https://github.com/bzyyyyyyyy/MCDR-AutoCommand",
+    "branch": "master",
+    "related_path": ".",
+    "labels": [
+      "tool"
+    ],
+    "introduction": {
+      "en_us": "Edit/send command stack & automatically send commands",
+      "zh_cn": "编辑/发送指令堆&自动发送指令"
+    },
+    "introduction_urls": {
+      "en_us": "https://raw.githubusercontent.com/MCDReforged/PluginCatalogue/master/plugins/auto_command/introduction.md",
+      "zh_cn": "https://raw.githubusercontent.com/MCDReforged/PluginCatalogue/master/plugins/auto_command/introduction-zh_cn.md"
+    }
+  },
+  "release": null,
+  "repository": {
+    "url": "https://github.com/bzyyyyyyyy/MCDR-AutoCommand",
+    "name": "MCDR-AutoCommand",
+    "full_name": "bzyyyyyyyy/MCDR-AutoCommand",
+    "html_url": "https://github.com/bzyyyyyyyy/MCDR-AutoCommand",
+    "description": "A plugin that supports assembling commands into stacks and sending them automatically",
+    "archived": false,
+    "stargazers_count": 3,
+    "watchers_count": 3,
+    "forks_count": 0,
+    "readme": null,
+    "readme_url": null,
+    "license": {
+      "key": "gpl-3.0",
+      "name": "GNU General Public License v3.0",
+      "spdx_id": "GPL-3.0",
+      "url": "https://api.github.com/licenses/gpl-3.0"
+    }
+  }
+}
