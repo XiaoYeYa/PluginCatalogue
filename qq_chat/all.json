@@ -1,0 +1,49 @@
+{
+  "meta": {
+    "schema_version": 4,
+    "id": "qq_chat",
+    "name": "QQChat",
+    "version": "3.0.2",
+    "link": "https://github.com/AnzhiZhang/MCDReforgedPlugins/tree/main/src/qq_api",
+    "authors": [
+      "Andy Zhang",
+      "Aimerny"
+    ],
+    "dependencies": {
+      "im_api": "^0.0.1",
+      "online_player_api": "^1.0.0"
+    },
+    "requirements": [
+      "aiocqhttp"
+    ],
+    "description": {
+      "en_us": "Useful Functions with QQ",
+      "zh_cn": "QQ 相关实用功能"
+    }
+  },
+  "plugin": {
+    "schema_version": 1,
+    "id": "qq_chat",
+    "authors": [
+      "Andy Zhang",
+      "Aimerny"
+    ],
+    "repository": "https://github.com/AnzhiZhang/MCDReforgedPlugins",
+    "branch": "master",
+    "related_path": "src/qq_chat",
+    "labels": [
+      "information",
+      "management"
+    ],
+    "introduction": {
+      "en_us": "*Data fetching failed*",
+      "zh_cn": "*数据拉取失败*"
+    },
+    "introduction_urls": {
+      "en_us": "https://raw.githubusercontent.com/AnzhiZhang/MCDReforgedPlugins/master/src/qq_chat/readme.md",
+      "zh_cn": "https://raw.githubusercontent.com/AnzhiZhang/MCDReforgedPlugins/master/src/qq_chat/readme.md"
+    }
+  },
+  "release": null,
+  "repository": null
+}

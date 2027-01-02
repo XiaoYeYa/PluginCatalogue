@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "schema_version": 4,
+    "id": "minecraft_command_register",
+    "name": "Minecraft Command Register",
+    "version": "2.16.3",
+    "link": "https://github.com/AnzhiZhang/MCDReforgedPlugins/tree/main/src/minecraft_command_register",
+    "authors": [
+      "Andy Zhang",
+      "ZhuRuoLing"
+    ],
+    "dependencies": {
+      "mcdreforged": "2.16.3"
+    },
+    "requirements": [],
+    "description": {
+      "en_us": "Register MCDReforged commands in Minecraft",
+      "zh_cn": "在 Minecraft 中注册 MCDReforged 指令"
+    }
+  },
+  "plugin": {
+    "schema_version": 1,
+    "id": "minecraft_command_register",
+    "authors": [
+      "Andy Zhang",
+      "ZhuRuoLing"
+    ],
+    "repository": "https://github.com/AnzhiZhang/MCDReforgedPlugins",
+    "branch": "master",
+    "related_path": "src/minecraft_command_register",
+    "labels": [
+      "api"
+    ],
+    "introduction": {
+      "en_us": "*Data fetching failed*",
+      "zh_cn": "*数据拉取失败*"
+    },
+    "introduction_urls": {
+      "en_us": "https://raw.githubusercontent.com/AnzhiZhang/MCDReforgedPlugins/master/src/minecraft_command_register/readme.md",
+      "zh_cn": "https://raw.githubusercontent.com/AnzhiZhang/MCDReforgedPlugins/master/src/minecraft_command_register/readme.md"
+    }
+  },
+  "release": null,
+  "repository": null
+}
